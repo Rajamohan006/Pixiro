@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color colorPrimary
+color colorSecondary
+color colorSurface
+drawable bright_24
+drawable cloud_upload_24
+drawable compress_24
+drawable crop_24
+drawable curve
+drawable drawable
+drawable edit_image
+drawable menu_overflow
+drawable mirror_image
+drawable perspective_24
+drawable photo_library
+drawable redo
+drawable rotate_image_24
+drawable tool_24
+drawable tune_24
+drawable undo
+drawable whitebalance_24
+font poppins_regular
+string app_name
+string permissions_denied
+style AppTheme
+xml file_paths

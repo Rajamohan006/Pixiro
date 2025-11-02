@@ -1,0 +1,4 @@
+com.raja.pixiro.android.test.androidApp-androidTest-0 /Users/iprotechs/Pixiro/androidApp/build/generated/res/resValues/androidTest/debug
+com.raja.pixiro.android.test.androidApp-mergeDebugAndroidTestResources-1 /Users/iprotechs/Pixiro/androidApp/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.raja.pixiro.android.test.androidApp-mergeDebugAndroidTestResources-2 /Users/iprotechs/Pixiro/androidApp/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.raja.pixiro.android.test.androidApp-debugAndroidTest-3 /Users/iprotechs/Pixiro/androidApp/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

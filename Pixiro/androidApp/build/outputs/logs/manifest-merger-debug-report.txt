@@ -1,0 +1,467 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:19:9-27:20
+	android:grantUriPermissions
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:23:13-47
+	android:authorities
+		INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:21:13-64
+	android:exported
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:22:13-37
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:20:13-62
+manifest
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:2:1-29:12
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:2:1-29:12
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:2:1-29:12
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:2:1-29:12
+MERGED from [:shared] /Users/iprotechs/Pixiro/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1f275373060b69df3f9bd94ecccd9898/transformed/coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/60fd4e991471e9617e950f33439672fe/transformed/navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2b40b9c52e879b34bbbcf91484a06278/transformed/navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/386385e4c4c6c565210f5f24121b45aa/transformed/navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/302be560d416cd70057526944d6ec00c/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-window-size-class-android:1.3.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/412541dca09c2363707bb4b88102107b/transformed/material3-window-size-class-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/c9f237ccd1e0d0b180e0fcfc7685ee9e/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5a925077903881c5add391d124db6020/transformed/datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/135153a6f92b879a0fe7f221eb959d18/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b48aabb4999d1c0376ee290218fbfb2d/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/e64c84b2da3c325578880b57d73d29a8/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/847ed9f9ad523518298574e75ce883dd/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/c96294f44a31fb2de6ea0c45dae728b2/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.play:app-update-ktx:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f1fc4cec0708929f26547b8485f3ff81/transformed/app-update-ktx-2.1.0/AndroidManifest.xml:2:1-14:12
+MERGED from [com.google.android.play:app-update:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad9147c0de4ac3e7e905b6b8687f1af4/transformed/app-update-2.1.0/AndroidManifest.xml:2:1-14:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ab0ed73b822e974f8f54903c497ceed2/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6b50caa1e30f2441d3f4c236529014dd/transformed/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b66c81871dde777e9d7d2388c863d5b5/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/55232a6fd10374f84366213ab9f0d152/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f84a8ba7bc0d1ead59c5d6d62bdc0367/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8ce9688e84088f290962b99efd25c7c9/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/380272b4989d0bdaf63bd178a991da0c/transformed/activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/013bb888ac4277bc1cd3a9bb987d0616/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-android:1.6.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/51b99b77c3090e78f73653d7859502f9/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1d2ed9d0e6ee525fb74c19cf0791cdef/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/781d7e5724ed5fa614e022aff0ea8dc4/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/623db4d8c59b5a693282049a86a8b5f8/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/63848e9801b3f9e21996cc1900b63fc2/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/e2495e6e16e7d0cc963f7f3adad4f4b6/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4690edb76e2ae1680144c669c85b7f84/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/9c0a1d035b147624c8789f5d1f11d542/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4825a42387e4f34fda3e7b2e6d457eac/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f8f6bbec0a618434ad646cc14da4b26c/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/94ed409d7d18e37c773f7474038bda52/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/dceaf70b6a40a02b9ae6974c607d8d6b/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/3da6d53bdf4f34163548287f7cc81379/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/58fdfaabd943a7d39f71d9fe11964b65/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/9083b5b9ae66de976025664101ba9bfe/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ac41d20bdf2ff0f54f955a24f725e32b/transformed/activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8e1b8f64c1ec8993a6bec813f2c8c735/transformed/activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8c1d12aac5c2265a4e043db700db8ee9/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1303162c390b3acff8b85ee6141bda86/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2bdcc01cf91c6f3b67bf0d2bf6c5e027/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4af9a44abdcea9edaceda27853d5f8f0/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/803693d7518b028804010ed9c14098e7/transformed/savedstate-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4c98162de34f6c471ebbf2b9c92a9dae/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8effc2d7ddd936469b658d75d19d2c54/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2de7365b990bb58bfacf1d3b2015d0d2/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/cc5930239281cb326bcac4c76d1ffe46/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0270cea8d3fc7254cd50cbaf74a4eadc/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/661ff32d3722c3dc3f83613da4d819ce/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/097c6c2e06d21a9fb5a7f41d1a6b5195/transformed/lifecycle-livedata-core-ktx-2.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/073fcb99545af9a9ca00c40ac2009ccb/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/7ecf0a39771e78300b6dde2ac79eac05/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/244d60f333987faee773003b11694104/transformed/lifecycle-livedata-2.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6eb2ec07e200f9009aac14955a3e9931/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b1cd9d6c7f83cd1d5c9cbccf6fe89e04/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6dad6f56bba19a2d7c8f201a2db4661a/transformed/lifecycle-viewmodel-2.9.0/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/14d537a68b4027cd7111e47d20ea28a7/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/363ba8b87e8fe646429a40392c66fd9e/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/11c9ac25bb5bee772a4c7aa73ba5edb0/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad204681bdad4618719074ed4db3216e/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5b85f0f574052c0b08d832a448684342/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/26c97acf093a8e70be88eda3e5998f25/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/63d804ab28a9209f1fc58713f426856b/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2ec491fe2182124c9bd4ac410ab8120e/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6525652105177ca424398fdd6c8b9c83/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d1ee0298068cf8806d24d2b38ad355c2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/908a344981a051d5909d922f7bf76ba8/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b8cbe4e065b658aff615852735f760bd/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:3:5-76
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:3:22-73
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:4:5-80
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:4:22-77
+uses-permission#android.permission.SET_WALLPAPER
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:5:5-72
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:5:22-69
+application
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:7:5-28:19
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:7:5-28:19
+MERGED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [com.google.android.play:app-update-ktx:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f1fc4cec0708929f26547b8485f3ff81/transformed/app-update-ktx-2.1.0/AndroidManifest.xml:11:5-12:19
+MERGED from [com.google.android.play:app-update-ktx:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f1fc4cec0708929f26547b8485f3ff81/transformed/app-update-ktx-2.1.0/AndroidManifest.xml:11:5-12:19
+MERGED from [com.google.android.play:app-update:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad9147c0de4ac3e7e905b6b8687f1af4/transformed/app-update-2.1.0/AndroidManifest.xml:11:5-12:19
+MERGED from [com.google.android.play:app-update:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad9147c0de4ac3e7e905b6b8687f1af4/transformed/app-update-2.1.0/AndroidManifest.xml:11:5-12:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ab0ed73b822e974f8f54903c497ceed2/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ab0ed73b822e974f8f54903c497ceed2/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5b85f0f574052c0b08d832a448684342/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5b85f0f574052c0b08d832a448684342/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d1ee0298068cf8806d24d2b38ad355c2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d1ee0298068cf8806d24d2b38ad355c2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:9:9-35
+	android:allowBackup
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:8:9-36
+	android:theme
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:10:9-40
+activity#com.raja.pixiro.android.MainActivity
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:11:9-18:20
+	android:exported
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:13:13-36
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:12:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:14:13-17:29
+action#android.intent.action.MAIN
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:15:17-69
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:15:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:16:17-77
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:16:27-74
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:24:13-26:54
+	android:resource
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:26:17-51
+	android:name
+		ADDED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:25:17-67
+uses-sdk
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+MERGED from [:shared] /Users/iprotechs/Pixiro/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared] /Users/iprotechs/Pixiro/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1f275373060b69df3f9bd94ecccd9898/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1f275373060b69df3f9bd94ecccd9898/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/60fd4e991471e9617e950f33439672fe/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/60fd4e991471e9617e950f33439672fe/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2b40b9c52e879b34bbbcf91484a06278/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2b40b9c52e879b34bbbcf91484a06278/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/386385e4c4c6c565210f5f24121b45aa/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/386385e4c4c6c565210f5f24121b45aa/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/302be560d416cd70057526944d6ec00c/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/302be560d416cd70057526944d6ec00c/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-window-size-class-android:1.3.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/412541dca09c2363707bb4b88102107b/transformed/material3-window-size-class-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-window-size-class-android:1.3.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/412541dca09c2363707bb4b88102107b/transformed/material3-window-size-class-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/c9f237ccd1e0d0b180e0fcfc7685ee9e/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/c9f237ccd1e0d0b180e0fcfc7685ee9e/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5a925077903881c5add391d124db6020/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5a925077903881c5add391d124db6020/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/135153a6f92b879a0fe7f221eb959d18/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/135153a6f92b879a0fe7f221eb959d18/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b48aabb4999d1c0376ee290218fbfb2d/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b48aabb4999d1c0376ee290218fbfb2d/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/e64c84b2da3c325578880b57d73d29a8/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/e64c84b2da3c325578880b57d73d29a8/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/847ed9f9ad523518298574e75ce883dd/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/847ed9f9ad523518298574e75ce883dd/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/c96294f44a31fb2de6ea0c45dae728b2/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/c96294f44a31fb2de6ea0c45dae728b2/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:app-update-ktx:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f1fc4cec0708929f26547b8485f3ff81/transformed/app-update-ktx-2.1.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:app-update-ktx:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f1fc4cec0708929f26547b8485f3ff81/transformed/app-update-ktx-2.1.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:app-update:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad9147c0de4ac3e7e905b6b8687f1af4/transformed/app-update-2.1.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:app-update:2.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad9147c0de4ac3e7e905b6b8687f1af4/transformed/app-update-2.1.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ab0ed73b822e974f8f54903c497ceed2/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ab0ed73b822e974f8f54903c497ceed2/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6b50caa1e30f2441d3f4c236529014dd/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6b50caa1e30f2441d3f4c236529014dd/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b66c81871dde777e9d7d2388c863d5b5/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b66c81871dde777e9d7d2388c863d5b5/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/55232a6fd10374f84366213ab9f0d152/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/55232a6fd10374f84366213ab9f0d152/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f84a8ba7bc0d1ead59c5d6d62bdc0367/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f84a8ba7bc0d1ead59c5d6d62bdc0367/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8ce9688e84088f290962b99efd25c7c9/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8ce9688e84088f290962b99efd25c7c9/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/380272b4989d0bdaf63bd178a991da0c/transformed/activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/380272b4989d0bdaf63bd178a991da0c/transformed/activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/013bb888ac4277bc1cd3a9bb987d0616/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/013bb888ac4277bc1cd3a9bb987d0616/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-android:1.6.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/51b99b77c3090e78f73653d7859502f9/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/51b99b77c3090e78f73653d7859502f9/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1d2ed9d0e6ee525fb74c19cf0791cdef/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1d2ed9d0e6ee525fb74c19cf0791cdef/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/781d7e5724ed5fa614e022aff0ea8dc4/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/781d7e5724ed5fa614e022aff0ea8dc4/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/623db4d8c59b5a693282049a86a8b5f8/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/623db4d8c59b5a693282049a86a8b5f8/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/63848e9801b3f9e21996cc1900b63fc2/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/63848e9801b3f9e21996cc1900b63fc2/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/e2495e6e16e7d0cc963f7f3adad4f4b6/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/e2495e6e16e7d0cc963f7f3adad4f4b6/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4690edb76e2ae1680144c669c85b7f84/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4690edb76e2ae1680144c669c85b7f84/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/9c0a1d035b147624c8789f5d1f11d542/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/9c0a1d035b147624c8789f5d1f11d542/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4825a42387e4f34fda3e7b2e6d457eac/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4825a42387e4f34fda3e7b2e6d457eac/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f8f6bbec0a618434ad646cc14da4b26c/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f8f6bbec0a618434ad646cc14da4b26c/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/94ed409d7d18e37c773f7474038bda52/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/94ed409d7d18e37c773f7474038bda52/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/dceaf70b6a40a02b9ae6974c607d8d6b/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/dceaf70b6a40a02b9ae6974c607d8d6b/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/3da6d53bdf4f34163548287f7cc81379/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/3da6d53bdf4f34163548287f7cc81379/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/58fdfaabd943a7d39f71d9fe11964b65/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/58fdfaabd943a7d39f71d9fe11964b65/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/9083b5b9ae66de976025664101ba9bfe/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/9083b5b9ae66de976025664101ba9bfe/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ac41d20bdf2ff0f54f955a24f725e32b/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ac41d20bdf2ff0f54f955a24f725e32b/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8e1b8f64c1ec8993a6bec813f2c8c735/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8e1b8f64c1ec8993a6bec813f2c8c735/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8c1d12aac5c2265a4e043db700db8ee9/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8c1d12aac5c2265a4e043db700db8ee9/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1303162c390b3acff8b85ee6141bda86/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/1303162c390b3acff8b85ee6141bda86/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2bdcc01cf91c6f3b67bf0d2bf6c5e027/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2bdcc01cf91c6f3b67bf0d2bf6c5e027/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4af9a44abdcea9edaceda27853d5f8f0/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4af9a44abdcea9edaceda27853d5f8f0/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/803693d7518b028804010ed9c14098e7/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/803693d7518b028804010ed9c14098e7/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4c98162de34f6c471ebbf2b9c92a9dae/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/4c98162de34f6c471ebbf2b9c92a9dae/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8effc2d7ddd936469b658d75d19d2c54/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/8effc2d7ddd936469b658d75d19d2c54/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2de7365b990bb58bfacf1d3b2015d0d2/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2de7365b990bb58bfacf1d3b2015d0d2/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/cc5930239281cb326bcac4c76d1ffe46/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/cc5930239281cb326bcac4c76d1ffe46/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0270cea8d3fc7254cd50cbaf74a4eadc/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0270cea8d3fc7254cd50cbaf74a4eadc/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/661ff32d3722c3dc3f83613da4d819ce/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/661ff32d3722c3dc3f83613da4d819ce/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/097c6c2e06d21a9fb5a7f41d1a6b5195/transformed/lifecycle-livedata-core-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/097c6c2e06d21a9fb5a7f41d1a6b5195/transformed/lifecycle-livedata-core-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/073fcb99545af9a9ca00c40ac2009ccb/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/073fcb99545af9a9ca00c40ac2009ccb/transformed/lifecycle-livedata-core-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/7ecf0a39771e78300b6dde2ac79eac05/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/7ecf0a39771e78300b6dde2ac79eac05/transformed/lifecycle-viewmodel-ktx-2.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/244d60f333987faee773003b11694104/transformed/lifecycle-livedata-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/244d60f333987faee773003b11694104/transformed/lifecycle-livedata-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6eb2ec07e200f9009aac14955a3e9931/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6eb2ec07e200f9009aac14955a3e9931/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b1cd9d6c7f83cd1d5c9cbccf6fe89e04/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b1cd9d6c7f83cd1d5c9cbccf6fe89e04/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6dad6f56bba19a2d7c8f201a2db4661a/transformed/lifecycle-viewmodel-2.9.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6dad6f56bba19a2d7c8f201a2db4661a/transformed/lifecycle-viewmodel-2.9.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/14d537a68b4027cd7111e47d20ea28a7/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/14d537a68b4027cd7111e47d20ea28a7/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/363ba8b87e8fe646429a40392c66fd9e/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/363ba8b87e8fe646429a40392c66fd9e/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/11c9ac25bb5bee772a4c7aa73ba5edb0/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/11c9ac25bb5bee772a4c7aa73ba5edb0/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad204681bdad4618719074ed4db3216e/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/ad204681bdad4618719074ed4db3216e/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5b85f0f574052c0b08d832a448684342/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/5b85f0f574052c0b08d832a448684342/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/26c97acf093a8e70be88eda3e5998f25/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/26c97acf093a8e70be88eda3e5998f25/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/63d804ab28a9209f1fc58713f426856b/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/63d804ab28a9209f1fc58713f426856b/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2ec491fe2182124c9bd4ac410ab8120e/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2ec491fe2182124c9bd4ac410ab8120e/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6525652105177ca424398fdd6c8b9c83/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/6525652105177ca424398fdd6c8b9c83/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d1ee0298068cf8806d24d2b38ad355c2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d1ee0298068cf8806d24d2b38ad355c2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/908a344981a051d5909d922f7bf76ba8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/908a344981a051d5909d922f7bf76ba8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b8cbe4e065b658aff615852735f760bd/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b8cbe4e065b658aff615852735f760bd/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+	android:targetSdkVersion
+		INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d1ee0298068cf8806d24d2b38ad355c2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d1ee0298068cf8806d24d2b38ad355c2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.raja.pixiro.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.raja.pixiro.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93

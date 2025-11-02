@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_undo.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/undo.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_bright_24.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/bright_24.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_edit_image.png.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/edit_image.png"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_redo.png.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/redo.png"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_compress_24.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/compress_24.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_mirror_image.png.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/mirror_image.png"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_whitebalance_24.png.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/whitebalance_24.png"
+    },
+    {
+        "merged": "com.raja.pixiro.android.androidApp-debug-62:/drawable_perspective_24.xml.flat",
+        "source": "com.raja.pixiro.android.androidApp-main-64:/drawable/perspective_24.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/font_poppins_regular.ttf.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/font/poppins_regular.ttf"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_rotate_image_24.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/rotate_image_24.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_curve.png.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/curve.png"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_drawable.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/drawable.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_tool_24.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/tool_24.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_cloud_upload_24.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/cloud_upload_24.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_photo_library.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/photo_library.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_tune_24.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/tune_24.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/drawable_menu_overflow.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/drawable/menu_overflow.xml"
+    },
+    {
+        "merged": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-debug-62:/xml_file_paths.xml.flat",
+        "source": "/Users/iprotechs/.gradle/daemon/8.10.2/com.raja.pixiro.android.androidApp-main-64:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.raja.pixiro.android.androidApp-debug-62:/drawable_crop_24.xml.flat",
+        "source": "com.raja.pixiro.android.androidApp-main-64:/drawable/crop_24.xml"
+    }
+]

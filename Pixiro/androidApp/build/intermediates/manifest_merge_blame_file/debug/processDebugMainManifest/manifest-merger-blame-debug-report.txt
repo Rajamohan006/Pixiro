@@ -1,0 +1,184 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.raja.pixiro.android"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+11-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:3:5-76
+11-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:3:22-73
+12    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+12-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:4:5-80
+12-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:4:22-77
+13    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+13-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:5:5-72
+13-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:5:22-69
+14
+15    <permission
+15-->[androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+16        android:name="com.raja.pixiro.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.raja.pixiro.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:7:5-28:19
+22        android:allowBackup="false"
+22-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:8:9-36
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.13.1] /Users/iprotechs/.gradle/caches/8.10.2/transforms/d854cba5d6ff697a48a04fe4c64ee97e/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:supportsRtl="true"
+26-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:9:9-35
+27        android:testOnly="true"
+28        android:theme="@style/AppTheme" >
+28-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:10:9-40
+29        <activity
+29-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:11:9-18:20
+30            android:name="com.raja.pixiro.android.MainActivity"
+30-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:12:13-41
+31            android:exported="true" >
+31-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:13:13-36
+32            <intent-filter>
+32-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:14:13-17:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:15:17-69
+33-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:15:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:16:17-77
+35-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:16:27-74
+36            </intent-filter>
+37        </activity>
+38
+39        <provider
+40            android:name="androidx.core.content.FileProvider"
+40-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:20:13-62
+41            android:authorities="com.raja.pixiro.android.fileprovider"
+41-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:21:13-64
+42            android:exported="false"
+42-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:22:13-37
+43            android:grantUriPermissions="true" >
+43-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:23:13-47
+44            <meta-data
+44-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:24:13-26:54
+45                android:name="android.support.FILE_PROVIDER_PATHS"
+45-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:25:17-67
+46                android:resource="@xml/file_paths" />
+46-->/Users/iprotechs/Pixiro/androidApp/src/main/AndroidManifest.xml:26:17-51
+47        </provider>
+48
+49        <uses-library
+49-->[androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+50            android:name="androidx.window.extensions"
+50-->[androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+51            android:required="false" />
+51-->[androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+52        <uses-library
+52-->[androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+53            android:name="androidx.window.sidecar"
+53-->[androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+54            android:required="false" />
+54-->[androidx.window:window:1.0.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/0ff900b3a0377bb4c559fbbaf9a7eb35/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+55
+56        <meta-data
+56-->[com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+57            android:name="com.google.android.gms.version"
+57-->[com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+58            android:value="@integer/google_play_services_version" />
+58-->[com.google.android.gms:play-services-basement:18.1.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/03116490dc7b2d63806ed139fd28de66/transformed/play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+59
+60        <activity
+60-->[androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+61            android:name="androidx.compose.ui.tooling.PreviewActivity"
+61-->[androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+62            android:exported="true" />
+62-->[androidx.compose.ui:ui-tooling-android:1.7.8] /Users/iprotechs/.gradle/caches/8.10.2/transforms/2cff5adb13f0e654384d0332a281af2e/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+63
+64        <provider
+64-->[androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+65            android:name="androidx.startup.InitializationProvider"
+65-->[androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+66            android:authorities="com.raja.pixiro.android.androidx-startup"
+66-->[androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+67            android:exported="false" >
+67-->[androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+68            <meta-data
+68-->[androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+69-->[androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+70                android:value="androidx.startup" />
+70-->[androidx.emoji2:emoji2:1.3.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/829f2dd4f7bbd2dcfb4984828ef4b32c/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+72-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:30:17-78
+73                android:value="androidx.startup" />
+73-->[androidx.lifecycle:lifecycle-process:2.9.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f6a864646d172ab949c33f1157d91a94/transformed/lifecycle-process-2.9.0/AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+76                android:value="androidx.startup" />
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+77        </provider>
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/iprotechs/.gradle/caches/8.10.2/transforms/b378af79edaf993bf3024342e13b24ac/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+98        <activity
+98-->[com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+99            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+99-->[com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
+100            android:exported="false"
+100-->[com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+101            android:stateNotNeeded="true"
+101-->[com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+102            android:theme="@style/Theme.PlayCore.Transparent" />
+102-->[com.google.android.play:core-common:2.0.3] /Users/iprotechs/.gradle/caches/8.10.2/transforms/f97470687db8eb3b3430377dcbfe14ed/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+103    </application>
+104
+105</manifest>

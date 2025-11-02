@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#E92E7F</color>
+    <color name="colorSecondary">#A9A8A4</color>
+    <color name="colorSurface">#2F2F2F</color>
+    <string name="app_name">Pixiro</string>
+    <string name="permissions_denied"> "Permission was not granted. Please enable access to photos to continue.",</string>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
